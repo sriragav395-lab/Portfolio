@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Raghavendra C | Aspiring AI/ML Engineer &amp; Developer Portfolio</title>
+  <meta name="description" content="Personal developer portfolio of Sri Raghavendra C — B.Sc. Information Technology graduate from Dr. G.R. Damodaran College of Science, Coimbatore. Aspiring AI/ML Engineer, Python &amp; Frontend Developer." />
+  <meta name="keywords" content="Sri Raghavendra C, AI/ML Engineer, B.Sc. Information Technology, Coimbatore, Python, MySQL, Web Development, Portfolio, SAP ABAP" />
+  <meta name="author" content="Sri Raghavendra C" />
+  <meta property="og:title" content="Sri Raghavendra C — Aspiring AI/ML Engineer Portfolio" />
+  <meta property="og:description" content="Explore projects, technical skills, education, and career interests of Sri Raghavendra C." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#05070D" />
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip to content for keyboard accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Premium Loading Screen -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo">SR<span class="accent-dot">.</span></div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <p class="preloader-text">Initializing Experience</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Global Ambient Lighting & Interactive Particle Background -->
+  <div class="ambient-canvas-wrap" aria-hidden="true">
+    <div class="ambient-mesh"></div>
+    <div class="light-beam beam-1"></div>
+    <div class="light-beam beam-2"></div>
+    <div class="light-beam beam-3"></div>
+    <div class="mouse-glow" id="mouseGlow"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <!-- 1. NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo magnetic" aria-label="Sri Raghavendra C Home">
+        <span class="logo-text">SR<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <div class="nav-indicator" id="navIndicator" aria-hidden="true"></div>
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="resume.html" class="btn btn-outline btn-sm magnetic" title="View &amp; Download Resume">
+          <i data-lucide="file-down" class="icon-sm"></i>
+          <span>Resume</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="resume.html" class="btn btn-primary btn-full" style="margin-top: 1rem;">
+        <i data-lucide="file-down" class="icon-sm"></i>
+        <span>Download Resume</span>
+      </a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge hero-reveal">
+            <span class="pulse-dot"></span>
+            <span>Open to Entry-Level AI/ML &amp; Tech Opportunities</span>
+          </div>
+
+          <p class="hero-greeting hero-reveal">Hello, I'm</p>
+          <h1 class="hero-title hero-reveal">
+            SRI RAGHAVENDRA <span class="gradient-text">C</span>
+          </h1>
+
+          <div class="hero-role-block hero-reveal">
+            <p class="hero-primary-role">Aspiring AI/ML Engineer</p>
+            <p class="hero-degree">B.Sc. Information Technology Graduate</p>
+          </div>
+
+          <div class="hero-typing-wrap hero-reveal" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typingText" class="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description hero-reveal">
+            Passionate about building intelligent applications, exploring machine learning, analyzing data, and creating modern web experiences.
+          </p>
+
+          <div class="hero-cta hero-reveal">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+            <a href="resume.html" class="btn btn-glass magnetic">
+              <i data-lucide="download" class="icon-sm"></i>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-outline magnetic">
+              <i data-lucide="mail" class="icon-sm"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Genuine Measurable Highlights from Resume -->
+          <div class="hero-metrics hero-reveal">
+            <div class="metric-item">
+              <span class="metric-value" data-count="6.98" data-decimals="2">6.98</span>
+              <span class="metric-label">B.Sc. IT CGPA</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value" data-count="84.5" data-decimals="1" data-suffix="%">84.5%</span>
+              <span class="metric-label">HSC Score</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value" data-count="5" data-decimals="0">5</span>
+              <span class="metric-label">Projects Built</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Technology-Inspired Visual -->
+        <div class="hero-visual hero-reveal">
+          <div class="hero-3d-frame">
+            <canvas id="hero3dCanvas" aria-label="Interactive 3D Neural Network Visualization"></canvas>
+            <!-- Floating HUD Telemetry Elements -->
+            <div class="hud-chip hud-chip-1">
+              <i data-lucide="cpu" class="icon-xs"></i>
+              <span>AI / ML Core</span>
+            </div>
+            <div class="hud-chip hud-chip-2">
+              <i data-lucide="database" class="icon-xs"></i>
+              <span>Python &amp; SQL</span>
+            </div>
+            <div class="hud-chip hud-chip-3">
+              <i data-lucide="code-2" class="icon-xs"></i>
+              <span>Web Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down-cue" aria-label="Scroll to About section">
+        <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+        <span class="scroll-cue-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- 3. ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Turning Curiosity Into <span class="gradient-text">Technology</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-col gs-reveal">
+            <p class="about-lead">
+              I am a B.Sc. Information Technology graduate with a strong interest in Artificial Intelligence, Machine Learning, Python programming, and web development. I enjoy exploring new technologies, developing practical applications, and continuously improving my technical knowledge.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-card glass-card">
+                <div class="pillar-icon"><i data-lucide="graduation-cap"></i></div>
+                <div>
+                  <h3>Educational Background</h3>
+                  <p>B.Sc. Information Technology (2023–2026) at Dr. G.R. Damodaran College of Science, Coimbatore with a 6.98 CGPA.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card glass-card">
+                <div class="pillar-icon"><i data-lucide="brain-circuit"></i></div>
+                <div>
+                  <h3>Technical Interests</h3>
+                  <p>Python, MySQL, SQL Server, HTML5 &amp; CSS3, JavaScript fundamentals, AI/ML fundamentals, Data Analysis, Power BI, and exploring SAP ABAP Development.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card glass-card">
+                <div class="pillar-icon"><i data-lucide="sparkles"></i></div>
+                <div>
+                  <h3>Learning Mindset</h3>
+                  <p>Hands-on builder who practises core concepts—from DOM manipulation and responsive layouts to compatibility logic and data analytics.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card glass-card">
+                <div class="pillar-icon"><i data-lucide="compass"></i></div>
+                <div>
+                  <h3>Career Aspirations</h3>
+                  <p>Seeking an entry-level AI/ML Engineer or technology role to apply my skills to real-world problems and grow alongside experienced teams.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Profile Card with 3D Tilt -->
+          <div class="about-card-col gs-reveal">
+            <div class="profile-tilt-card tilt-card glass-card glow-border">
+              <div class="profile-card-header">
+                <div class="profile-monogram">
+                  <span>SR</span>
+                  <div class="monogram-ring"></div>
+                </div>
+                <div class="profile-status">
+                  <span class="status-dot"></span>
+                  <span>Fresher &bull; Ready to Contribute</span>
+                </div>
+              </div>
+
+              <div class="profile-card-body">
+                <h3 class="profile-name">Sri Raghavendra C</h3>
+                <p class="profile-subtitle">B.Sc. Information Technology (2023–2026)</p>
+                <p class="profile-college">Dr. G.R. Damodaran College of Science, Coimbatore</p>
+
+                <div class="profile-meta-list">
+                  <div class="meta-row">
+                    <i data-lucide="map-pin" class="icon-sm"></i>
+                    <span>Selvapuram, Coimbatore, Tamil Nadu</span>
+                  </div>
+                  <div class="meta-row">
+                    <i data-lucide="languages" class="icon-sm"></i>
+                    <span>English &amp; Tamil (Read, Write, Speak)</span>
+                  </div>
+                  <div class="meta-row">
+                    <i data-lucide="wrench" class="icon-sm"></i>
+                    <span>VS Code, XAMPP, MySQL, GitHub</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-card-footer">
+                <a href="https://github.com/sriragav395-lab" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+                  <i data-lucide="github" class="icon-sm"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/sriragavendra-c-740988389" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+                  <i data-lucide="linkedin" class="icon-sm"></i>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">02 / Technical Capabilities</span>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Tech Stack</span></h2>
+          <p class="section-subtitle">Foundational technologies, tools, and active learning areas from my academic and project journey.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <div class="skill-category-card glass-card glow-border interactive-skill-card gs-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon-box"><i data-lucide="terminal"></i></div>
+              <div>
+                <h3>Programming &amp; Databases</h3>
+                <span class="skill-tag">Core Foundation</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Python</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">JavaScript <em class="skill-qualifier">(Basics)</em></span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">SQL Server</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-category-card glass-card glow-border interactive-skill-card gs-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon-box"><i data-lucide="layout-grid"></i></div>
+              <div>
+                <h3>Frontend Development</h3>
+                <span class="skill-tag">UI &amp; Web</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">HTML5 &amp; CSS3</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">DOM Manipulation</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Responsive Layouts</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Git &amp; GitHub <em class="skill-qualifier">(Basics)</em></span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Data & AI -->
+          <div class="skill-category-card glass-card glow-border interactive-skill-card gs-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon-box"><i data-lucide="sparkles"></i></div>
+              <div>
+                <h3>Data &amp; AI</h3>
+                <span class="skill-tag">Primary Focus</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">AI/ML Fundamentals</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Data Analysis <em class="skill-qualifier">(Basics)</em></span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Power BI <em class="skill-qualifier">(Basics)</em></span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Microsoft Excel</span>
+                <span class="skill-pulse-bar" aria-hidden="true"><span></span></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Additional Career Interest -->
+          <div class="skill-category-card glass-card glow-border interactive-skill-card interest-highlight gs-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon-box purple"><i data-lucide="layers"></i></div>
+              <div>
+                <h3>Additional Career Interest</h3>
+                <span class="skill-tag tag-purple">Exploring / Learning Interest</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">SAP ABAP Development <em class="skill-qualifier">(Learning Interest)</em></span>
+                <span class="skill-pulse-bar purple" aria-hidden="true"><span></span></span>
+              </li>
+            </ul>
+            <p class="skill-note">
+              Represented strictly as an active career &amp; learning interest in enterprise application development alongside my primary AI/ML focus.
+            </p>
+            <div class="tools-known-strip">
+              <span class="tools-label">Tools Known:</span>
+              <span class="tool-badge">VS Code</span>
+              <span class="tool-badge">XAMPP</span>
+              <span class="tool-badge">MySQL</span>
+              <span class="tool-badge">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">03 / Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Practical web applications and frontend UI builds crafted to master logic, DOM manipulation, and responsive layout systems.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="project-filters gs-reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (5)</button>
+          <button class="filter-btn" data-filter="featured" role="tab" aria-selected="false">Featured</button>
+          <button class="filter-btn" data-filter="javascript" role="tab" aria-selected="false">JavaScript Apps</button>
+          <button class="filter-btn" data-filter="html-css" role="tab" aria-selected="false">HTML &amp; CSS UI</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered cleanly by JS from verified resume data so cards & modal stay 100% in sync -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">04 / Academic Journey</span>
+          <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <article class="timeline-item gs-reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card glow-border">
+              <div class="timeline-top">
+                <span class="timeline-year">2023 – 2026</span>
+                <span class="timeline-score">CGPA: 6.98</span>
+              </div>
+              <h3>Bachelor of Science in Information Technology (B.Sc. IT)</h3>
+              <p class="timeline-inst">Dr. G.R. Damodaran College of Science, Coimbatore, Tamil Nadu</p>
+              <p class="timeline-desc">Building a strong foundation in programming, databases, web development, and exploring Artificial Intelligence &amp; Machine Learning.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item gs-reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card glow-border">
+              <div class="timeline-top">
+                <span class="timeline-year">2023</span>
+                <span class="timeline-score">84.5%</span>
+              </div>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-inst">Vasavi Vidhyalaya Matriculation Higher Secondary School, Coimbatore</p>
+            </div>
+          </article>
+
+          <article class="timeline-item gs-reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card glow-border">
+              <div class="timeline-top">
+                <span class="timeline-year">2021</span>
+                <span class="timeline-score">Pass</span>
+              </div>
+              <h3>Secondary School Leaving Certificate (SSLC)</h3>
+              <p class="timeline-inst">Vasavi Vidhyalaya Matriculation Higher Secondary School, Coimbatore</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CAREER INTERESTS & 8. SOFT SKILLS -->
+    <section id="interests" class="section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">05 / Direction &amp; Strengths</span>
+          <h2 class="section-title">Career Interests &amp; <span class="gradient-text">Soft Skills</span></h2>
+        </div>
+
+        <!-- Career Interests -->
+        <div class="interests-grid">
+          <div class="interest-card tilt-card glass-card glow-border gs-reveal">
+            <div class="interest-badge">Primary Career Focus</div>
+            <div class="interest-icon"><i data-lucide="brain-circuit"></i></div>
+            <h3>AI &amp; MACHINE LEARNING</h3>
+            <p>Python, AI/ML fundamentals, data analytics, and intelligent applications.</p>
+            <div class="interest-tags">
+              <span>Python</span>
+              <span>AI/ML Fundamentals</span>
+              <span>Data Analytics</span>
+              <span>Power BI</span>
+            </div>
+          </div>
+
+          <div class="interest-card tilt-card glass-card glow-border interest-purple gs-reveal">
+            <div class="interest-badge badge-purple">Learning Interest (Not Prior Experience)</div>
+            <div class="interest-icon purple"><i data-lucide="building-2"></i></div>
+            <h3>SAP ABAP DEVELOPMENT</h3>
+            <p>Interested in enterprise application development and SAP ABAP technologies.</p>
+            <div class="interest-tags">
+              <span>Enterprise Apps</span>
+              <span>SAP ABAP</span>
+              <span>SQL Foundations</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="soft-skills-wrap gs-reveal">
+          <h3 class="soft-skills-heading">Core Soft Skills</h3>
+          <div class="soft-skills-grid">
+            <div class="soft-skill-card glass-card">
+              <i data-lucide="puzzle"></i>
+              <span>Problem Solving</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i data-lucide="line-chart"></i>
+              <span>Analytical Thinking</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i data-lucide="users"></i>
+              <span>Team Collaboration</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i data-lucide="message-square"></i>
+              <span>Communication Skills</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i data-lucide="clock"></i>
+              <span>Time Management</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i data-lucide="zap"></i>
+              <span>Quick Learner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">06 / Get In Touch</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Great Together</span></h2>
+          <p class="section-subtitle">I am open to entry-level opportunities, internships, and opportunities to learn and grow in technology.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-col gs-reveal">
+            <div class="contact-card glass-card glow-border">
+              <h3>Direct Contact Details</h3>
+              <p class="contact-card-sub">Reach out via email, phone, or connect on LinkedIn &amp; GitHub.</p>
+
+              <div class="contact-items">
+                <a href="mailto:sriragav395@gmail.com" class="contact-item">
+                  <div class="contact-icon"><i data-lucide="mail"></i></div>
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">sriragav395@gmail.com</span>
+                  </div>
+                </a>
+
+                <a href="tel:+919442694287" class="contact-item">
+                  <div class="contact-icon"><i data-lucide="phone"></i></div>
+                  <div>
+                    <span class="contact-label">Phone</span>
+                    <span class="contact-value">+91 9442694287</span>
+                  </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/sriragavendra-c-740988389" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <div class="contact-icon"><i data-lucide="linkedin"></i></div>
+                  <div>
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">linkedin.com/in/sriragavendra-c-740988389</span>
+                  </div>
+                </a>
+
+                <a href="https://github.com/sriragav395-lab" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <div class="contact-icon"><i data-lucide="github"></i></div>
+                  <div>
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">github.com/sriragav395-lab</span>
+                  </div>
+                </a>
+
+                <div class="contact-item">
+                  <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                  <div>
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Selvapuram, Coimbatore, Tamil Nadu, India</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-col gs-reveal">
+            <form id="contactForm" class="contact-form glass-card glow-border" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Name</label>
+                  <input type="text" id="contactName" name="name" placeholder="Your full name" required autocomplete="name" />
+                  <span class="field-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Email</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required autocomplete="email" />
+                  <span class="field-error" id="emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Entry-level opportunity / Internship / Collaboration" required />
+                <span class="field-error" id="subjectError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary magnetic" id="submitBtn">
+                  <i data-lucide="send" class="icon-sm"></i>
+                  <span>Send Message</span>
+                </button>
+                <button type="button" class="btn btn-glass" id="copyEmailBtn" title="Copy email address">
+                  <i data-lucide="copy" class="icon-sm"></i>
+                  <span>Copy Email</span>
+                </button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">SR<span class="accent-dot">.</span></a>
+        <div>
+          <p class="footer-name">Sri Raghavendra C</p>
+          <p class="footer-tagline">Aspiring AI/ML Engineer | Technology Enthusiast</p>
+        </div>
+      </div>
+
+      <div class="footer-socials">
+        <a href="mailto:sriragav395@gmail.com" aria-label="Email Sri Raghavendra" class="footer-social-link">
+          <i data-lucide="mail" class="icon-sm"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/sriragavendra-c-740988389" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social-link">
+          <i data-lucide="linkedin" class="icon-sm"></i>
+        </a>
+        <a href="https://github.com/sriragav395-lab" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer-social-link">
+          <i data-lucide="github" class="icon-sm"></i>
+        </a>
+      </div>
+
+      <div class="footer-right">
+        <p class="copyright">&copy; <span id="currentYear">2026</span> Sri Raghavendra C. All rights reserved.</p>
+        <a href="#home" class="back-to-top magnetic" aria-label="Back to top">
+          <i data-lucide="arrow-up" class="icon-sm"></i>
+          <span>Top</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog glass-card glow-border">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-preview" id="modalPreview"></div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="modal-badge" id="modalBadge"></span>
+          <div class="modal-tech" id="modalTech"></div>
+        </div>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalDescription" class="modal-description"></p>
+        <div class="modal-highlights" id="modalHighlights"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts: Three.js, GSAP + ScrollTrigger, Lucide Icons, and App Modules -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/particles.js" defer></script>
+  <script src="js/hero3d.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

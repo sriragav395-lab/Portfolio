@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Sri Raghavendra C</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #4b5563;
+      --accent: #1d4ed8;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #080e1b;
+      color: var(--ink);
+      padding: 2rem 1rem;
+      line-height: 1.5;
+    }
+    .toolbar {
+      max-width: 850px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      background: rgba(12, 19, 36, 0.85);
+      color: #f8fafc;
+    }
+    .tool-btn.primary {
+      background: linear-gradient(135deg, #2563eb, #0284c7);
+      border-color: rgba(0, 229, 255, 0.45);
+    }
+    .sheet {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 2.5rem 2.75rem;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 2px solid #111827;
+      margin-bottom: 1.25rem;
+    }
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .contact-list {
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: grid;
+      gap: 0.25rem;
+    }
+    .contact-list a { color: var(--accent); text-decoration: none; }
+    section { margin-bottom: 1.25rem; }
+    h2 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.3rem;
+      margin-bottom: 0.65rem;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+    .edu-item, .proj-item { margin-bottom: 0.75rem; }
+    .edu-sub { color: var(--muted); font-size: 0.9rem; }
+    .proj-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .proj-desc { font-size: 0.88rem; color: #374151; }
+    .skills-cols {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      font-size: 0.86rem;
+    }
+    .skills-cols h3 { font-size: 0.82rem; text-transform: uppercase; margin-bottom: 0.35rem; }
+    .skills-cols ul { padding-left: 1rem; color: #374151; }
+    .meta-strip {
+      font-size: 0.86rem;
+      color: #374151;
+      padding: 0.6rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
+    .decl { font-size: 0.84rem; color: var(--muted); }
+    @media (max-width: 720px) {
+      .sheet { padding: 1.5rem; }
+      .skills-cols { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .sheet { box-shadow: none; padding: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="tool-btn">&larr; Back to Portfolio</a>
+    <button type="button" class="tool-btn primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header class="header">
+      <div>
+        <h1>SRI RAGAVENDRA C</h1>
+      </div>
+      <div class="contact-list">
+        <div>Email: <a href="mailto:sriragav395@gmail.com">sriragav395@gmail.com</a></div>
+        <div>Phone: 9442694287</div>
+        <div>LinkedIn: <a href="https://www.linkedin.com/in/sriragavendra-c-740988389" target="_blank" rel="noopener noreferrer">linkedin.com/in/sriragavendra-c-740988389</a></div>
+        <div>GitHub: <a href="https://github.com/sriragav395-lab" target="_blank" rel="noopener noreferrer">github.com/sriragav395-lab</a></div>
+        <div>Location: Selvapuram, Coimbatore</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p class="proj-desc">
+        BSc IT fresher seeking an entry-level AI/ML Engineer role. I have a foundation in Python, MySQL and web development, and I am currently learning AI/ML, data analysis, Power BI and Excel. I aim to apply these skills to real problems and grow as an AI/ML engineer.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="row"><strong>Bachelor of Science in Information Technology (BSc IT)</strong><strong>2023 - 2026</strong></div>
+        <div class="row edu-sub"><span>Dr. G.R. Damodaran College of Science, Coimbatore</span><span>CGPA : 6.98</span></div>
+      </div>
+      <div class="edu-item">
+        <div class="row"><strong>Higher Secondary Certificate (HSC)</strong><strong>2023</strong></div>
+        <div class="row edu-sub"><span>Vasavi Vidhyalaya Matriculation Higher Secondary School, Coimbatore</span><span>84.5%</span></div>
+      </div>
+      <div class="edu-item">
+        <div class="row"><strong>Secondary School Leaving Certificate (SSLC)</strong><strong>2021</strong></div>
+        <div class="row edu-sub"><span>Vasavi Vidhyalaya Matriculation Higher Secondary School, Coimbatore</span><span>Pass</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="proj-item">
+        <div class="proj-title">PC Component Picker (PC Builder Pro) – Web Application</div>
+        <p class="proj-desc">Developed a web-based application that helps users select compatible PC components such as processors, motherboards, RAM, storage devices, and graphics cards. The system assists users in building a customized PC configuration based on their requirements and budget. Implemented component compatibility checks and user-friendly interfaces to simplify the PC building process. GitHub: <a href="https://github.com/sriragav395-lab/pc-builder-pro" target="_blank" rel="noopener noreferrer">github.com/sriragav395-lab/pc-builder-pro</a></p>
+      </div>
+      <div class="proj-item">
+        <div class="proj-title">Rock, Paper, Scissors Game – Frontend Project (HTML, CSS, JavaScript)</div>
+        <p class="proj-desc">A browser-based game in which the user plays against the computer. The computer's choice is generated randomly using JavaScript, and the program compares both choices to decide the winner and displays the result on the screen. This project helped me practise event handling, conditional logic and updating the page dynamically.</p>
+      </div>
+      <div class="proj-item">
+        <div class="proj-title">To-Do List Application – Frontend Project (HTML, CSS, JavaScript)</div>
+        <p class="proj-desc">A simple task management web application that lets users add new tasks and remove completed ones. JavaScript handles the user input and updates the task list dynamically on the page, while HTML and CSS provide a clean, easy-to-use interface. This project helped me practise DOM manipulation and event handling.</p>
+      </div>
+      <div class="proj-item">
+        <div class="proj-title">YouTube Clone Design – Frontend Project (HTML, CSS)</div>
+        <p class="proj-desc">A front-end design that recreates the look of the YouTube home page using HTML and CSS. It includes a top navigation area, a sidebar and a grid of video thumbnails arranged with CSS layout techniques. This project helped me practise page structure, styling and layout design.</p>
+      </div>
+      <div class="proj-item">
+        <div class="proj-title">Spotify Clone Design – Frontend Project (HTML, CSS)</div>
+        <p class="proj-desc">A front-end design that recreates the Spotify web player interface using HTML and CSS. It features a navigation sidebar, playlist sections and a music player bar styled with CSS. This project helped me practise building well-structured, visually consistent web pages.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-cols">
+        <div>
+          <h3>Programming</h3>
+          <ul><li>Python</li><li>MySQL</li><li>JavaScript (Basics)</li><li>SQL Server</li></ul>
+        </div>
+        <div>
+          <h3>Frontend</h3>
+          <ul><li>HTML5 &amp; CSS3</li><li>DOM Manipulation</li><li>Responsive Layouts</li><li>Git &amp; GitHub (Basics)</li></ul>
+        </div>
+        <div>
+          <h3>Data &amp; AI</h3>
+          <ul><li>AI/ML Fundamentals</li><li>Data Analysis (Basics)</li><li>Power BI (Basics)</li><li>Microsoft Excel</li></ul>
+        </div>
+        <div>
+          <h3>Soft Skills</h3>
+          <ul><li>Problem Solving</li><li>Analytical Thinking</li><li>Team Collaboration</li><li>Communication Skills</li><li>Time Management</li><li>Quick Learner</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="meta-strip">
+      <strong>Tools Known:</strong> VS Code, XAMPP, MySQL, GitHub &nbsp;|&nbsp;
+      <strong>Languages:</strong> English (Read, Write, Speak), Tamil (Read, Write, Speak)
+    </div>
+
+    <section>
+      <h2>Declaration</h2>
+      <p class="decl">
+        I hereby declare that all the information provided in this resume is true and accurate to the best of my knowledge and belief. I understand that any false information may lead to disqualification from employment. I am responsible for the authenticity of the details mentioned above. I look forward to contributing my skills and knowledge to the organization.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
